@@ -15,16 +15,18 @@ const Index = () => {
 
       {/* Menu Intro */}
       <section className="container mx-auto px-4 pt-10 pb-4 max-w-5xl text-center">
-        <h2 className="font-display text-3xl md:text-4xl text-foreground mb-3">{t("menu_title")}</h2>
+        <h2 className="font-display text-3xl md:text-4xl text-foreground mb-3">
+          {t("menu_title")}
+        </h2>
         <p className="text-muted-foreground font-body text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
           {t("menu_subtitle")}
         </p>
       </section>
 
       {/* Call Us Marquee (hidden) */}
-      {/* <Marquee /> */}
+      <Marquee />
 
-      <main className="flex-1 container mx-auto px-4 py-8 max-w-5xl">
+      <main className="flex-1 container mx-auto px-4 py-3 max-w-5xl">
         <MenuSection />
       </main>
       <Footer />
