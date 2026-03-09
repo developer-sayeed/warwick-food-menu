@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 249 22% 18%;
+
+    --card: 220 18% 94%;
+    --card-foreground: 249 22% 18%;
+
+    --popover: 220 20% 97%;
+    --popover-foreground: 249 22% 18%;
+
+    --primary: 249 22% 30%;
+    --primary-foreground: 220 20% 97%;
+
+    --secondary: 220 15% 88%;
+    --secondary-foreground: 249 22% 18%;
+
+    --muted: 220 10% 90%;
+    --muted-foreground: 249 10% 45%;
+
+    --accent: 249 22% 30%;
+    --accent-foreground: 220 20% 97%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 86%;
+    --input: 220 15% 86%;
+    --ring: 249 22% 30%;
+
+    --radius: 0.5rem;
+
+    --cream: 220 20% 97%;
+    --charcoal: 249 22% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+  }
+}
